@@ -206,7 +206,6 @@ Check out my [GitHub](https://github.com/karthick151205) for the latest work and
 
 ```javascript
 const currentlyLearning = [
-  "TypeScript",
   "React",
   "Node.js & Express.js",
   "Artificial Intelligence",
