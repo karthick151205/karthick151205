@@ -58,7 +58,7 @@ mission: "Building responsive, practical, real-world web applications"
 
 **Languages**
 <br/>
-<img src="https://skillicons.dev/icons?i=java,c,python,js,ts&theme=dark" />
+<img src="https://skillicons.dev/icons?i=java,c,python&theme=dark" />
 
 **Frontend**
 <br/>
